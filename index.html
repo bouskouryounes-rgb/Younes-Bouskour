@@ -3,167 +3,285 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Younes Bouskour - Portfolio</title>
     
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet"/>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    
     <link rel="stylesheet" href="style.css">
-
-    <title>Younes's Portfolio</title>
 </head>
 
 <body>
 
 <nav>
-  <div class="nav__content">
-      <div class="logo"><a href="#">Younes</a></div>
-
-      <label for="check" class="checkbox">
-          <i class="ri-menu-fill"></i>
-      </label>
-      <input type="checkbox" name="check" id="check">
-
-      <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#resume">Resume</a></li>
-          <li><a href="#services">services</a></li>
-          <li><a href="#contact">Contact</a></li>
-      </ul>
-  </div>
+  <a href="#home" class="logo">Younes</a>
+  <label for="menu-toggle" class="menu-btn" aria-label="Toggle Navigation Menu">
+    <i class="ri-menu-fill" aria-hidden="true"></i>
+  </label>
+  <input type="checkbox" class="menu-toggle" id="menu-toggle" aria-hidden="true">
+  <ul role="list">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
 </nav>
-
-<section class="section" id="home">
-    <div class="section__container">
-
-        <div class="content">
-            <p class="subtitle">HELLO</p>
-
-            <h1 class="title">
-              I'm <span>Younes<br>a</span> Junior Web Developer
-            </h1>
-
-            <p class="description">
-                My name is Younes Bouskour, and I’m a junior developer still building my skills and exploring the world of programming. 
-                I enjoy solving problems, learning new technologies, and creating small projects that help me improve. 
-                I'm curious, motivated, and ready to grow into a professional developer.
-            </p>
-
-            <div class="action__btns">
-                <button class="hire__me">Hire Me</button>
-                <button class="portfolio">Portfolio</button>
-            </div>
-        </div>
-
-        <div class="image">
-            <img src="profile.jpg.png" alt="profile"/>
-        </div>
-
+<main>
+<section class="section home" aria-label="Home Section">
+  <article class="content">
+    <p class="subtitle">HELLO</p>
+            <h1 class="title myName">I'm <span>Younes<br>a</span> Junior Web Developer</h1>
+    <p class="description">
+      My name is Younes Bouskour, and I'm a junior developer still building my skills and exploring the world of programming. 
+      I enjoy solving problems, learning new technologies, and creating small projects that help me improve. 
+      I'm curious, motivated, and ready to grow into a professional developer.
+    </p>
+    <div class="action__btns">
+      <a href="#contact" class="hire__me" aria-label="Hire Me Button">Hire Me</a>
+      <a href="#services" class="portfolio" aria-label="View Portfolio Button">Portfolio</a>
     </div>
+  </article>
+  <img src="image.png" alt="Younes Bouskour - Junior Web Developer Profile Picture" class="image"/>
 </section>
 
-<section class="about-section" id="about">
-  <div class="about-container">
-
-    <div class="about-img">
-      <img src="devlogo.png" alt="Younes">
+<section class="about-section about" id="about" aria-label="About Me Section">
+    <div class="about-visual">
+    <div class="code-badge">
+      <i class="fab fa-html5 badge-icon html-icon"></i>
+      <i class="fab fa-css3-alt badge-icon css-icon"></i>
+      <div class="badge-text">
+        <span>Pure</span>
+        <span>HTML & CSS</span>
+      </div>
     </div>
-
+  </div>
+  <article class="about-content">
+    <span class="about-subtitle">Get To Know Me</span>
+    <h2>About Me</h2>
     <div class="about-text">
-      <h2>About Me</h2>
-      <p>
-        I'm a junior web developer passionate about creating beautiful and functional websites. 
-        I love learning new technologies and working on creative projects that challenge me to improve.
-      </p>
-      <p>
-        My goal is to master modern web development and work on real-world projects that help clients grow.
-      </p>
-      <a class="about-btn" href="#contact">Contact Me</a>
+      <p>I'm a junior web developer passionate about creating beautiful and functional websites. I love learning new technologies and working on creative projects that challenge me to improve.</p>
+      <p>My goal is to master modern web development and work on real-world projects that help clients grow.</p>
     </div>
-
-  </div>
+    <div class="about-highlights">
+      <span class="highlight-tag"><i class="fas fa-lightbulb"></i> Creative Problem Solver</span>
+      <span class="highlight-tag"><i class="fas fa-rocket"></i> Fast Learner</span>
+      <span class="highlight-tag"><i class="fas fa-users"></i> Team Player</span>
+    </div>
+    <div class="about-stats">
+      <article class="stat-item">
+        <i class="fas fa-project-diagram stat-icon"></i>
+        <div>
+          <h4>10</h4>
+          <p>Projects Completed</p>
+        </div>
+      </article>
+      <article class="stat-item">
+        <i class="fas fa-code stat-icon"></i>
+        <div>
+          <h4>3</h4>
+          <p>Technologies Mastered</p>
+        </div>
+      </article>
+      <article class="stat-item">
+        <i class="fas fa-heart stat-icon"></i>
+        <div>
+          <h4>100%</h4>
+          <p>Dedicated</p>
+        </div>
+      </article>
+    </div>
+    <div class="about-actions">
+      <a class="about-btn primary" href="#contact"><i class="fas fa-envelope"></i> Contact Me</a>
+      <a class="about-btn secondary" href="#resume"><i class="fas fa-file-alt"></i> View Resume</a>
+    </div>
+  </article>
 </section>
 
-<section class="skills-section" id="skills">
+<section class="skills-section skills" id="skills" aria-label="Skills Section">
   <h2>My Skills</h2>
-
+  <p>Here are the technologies and tools I work with</p>
   <div class="skills-grid">
-    <div class="skill-box">HTML</div>
-    <div class="skill-box">CSS</div>
-    <div class="skill-box">Java</div>
-    <div class="skill-box">Mysql</div>
-    <div class="skill-box">Git / GitHub</div>
-    <div class="skill-box">Design</div>
+    <article class="skill-box">
+      <i class="fab fa-html5 skill-icon"></i>
+      <h3>HTML</h3>
+      <div class="skill-level">
+        <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+        <span>85%</span>
+      </div>
+    </article>
+    <article class="skill-box">
+      <i class="fab fa-css3-alt skill-icon"></i>
+      <h3>CSS</h3>
+      <div class="skill-level">
+        <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+        <span>80%</span>
+      </div>
+    </article>
+    <article class="skill-box">
+      <i class="fas fa-mobile-alt skill-icon"></i>
+      <h3>Responsive Design</h3>
+      <div class="skill-level">
+        <div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div>
+        <span>75%</span>
+      </div>
+    </article>
   </div>
 </section>
 
 
-<section class="resume-section" id="resume">
+<section class="resume-section resume" aria-label="Resume Section">
   <h2>Resume</h2>
-
+  <p class="resume-description">My educational background and professional experience</p>
   <div class="resume-container">
-
-    <div class="resume-card">
-      <h3>Education</h3>
-      <p>🎓 Bachelor in Economics & Management</p>
-      <p>📅 University Hassan II – Casablanca</p>
-    </div>
-
-    <div class="resume-card">
-      <h3>Experience</h3>
-      <p>💼 Junior Developer — Learning & Projects</p>
-      <p>📅 Present</p>
-    </div>
-
+    <article class="resume-column">
+      <header class="resume-header">
+        <div class="resume-icon"><i class="fas fa-graduation-cap"></i></div>
+        <h3>Education</h3>
+      </header>
+      <article class="resume-card">
+        <div class="resume-timeline">
+          <div class="timeline-dot"></div>
+          <div class="timeline-line"></div>
+        </div>
+        <div class="resume-content">
+          <span class="resume-date">2020 - 2023</span>
+          <h4>Bachelor in Economics & Management</h4>
+          <p class="resume-institution"><i class="fas fa-university"></i> University Hassan II – Casablanca</p>
+          <p class="resume-detail">Focused on business administration, economics, and management principles.</p>
+        </div>
+      </article>
+    </article>
+    <article class="resume-column">
+      <header class="resume-header">
+        <div class="resume-icon"><i class="fas fa-briefcase"></i></div>
+        <h3>Experience</h3>
+      </header>
+      <article class="resume-card">
+        <div class="resume-timeline">
+          <span class="timeline-dot"></span>
+          <span class="timeline-line"></span>
+        </div>
+        <div>
+          <span class="resume-date">Present</span>
+          <h4>Junior Web Developer</h4>
+          <p class="resume-institution"><i class="fas fa-laptop-code"></i> Learning & Personal Projects</p>
+          <p class="resume-detail">Building web applications and learning modern technologies through hands-on projects.</p>
+        </div>
+      </article>
+      <article class="resume-card">
+        <div class="resume-timeline">
+          <span class="timeline-dot"></span>
+        </div>
+        <div>
+          <span class="resume-date">Previous</span>
+          <h4>Auto Repair & Workshop Management</h4>
+          <p class="resume-institution"><i class="fas fa-wrench"></i> Workshop Experience</p>
+          <p class="resume-detail">Managed workshop operations, diagnostics, repairs, and customer relations.</p>
+        </div>
+      </article>
+    </article>
   </div>
 </section>
 
-<section class="services-section" id="services">
+<section class="services-section services" id="services" aria-label="Services Section">
   <h2>My Services</h2>
-
+  <p class="services-description">What I can offer and help you with</p>
   <div class="services-grid">
-
-    <div class="service-card">
-      <h3>Web Development</h3>
+      <article class="service-card">
+        <i class="fas fa-code service-icon"></i>
+        <h3>Web Development</h3>
       <p>Beginner web developer learning the basics and building small projects to grow my skills and become a professional.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Economics & Management</h3>
+      <ul class="service-features">
+        <li><i class="fas fa-check"></i> Frontend Development</li>
+        <li><i class="fas fa-check"></i> Responsive Design</li>
+        <li><i class="fas fa-check"></i> HTML & CSS Design</li>
+      </ul>
+    </article>
+      <article class="service-card">
+        <i class="fas fa-chart-line service-icon"></i>
+        <h3>Economics & Management</h3>
       <p>I have experience working at ANP Casablanca, where I gained exposure to port operations, logistics, and administrative workflows.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Auto Repair & Workshop Management</h3>
+      <ul class="service-features">
+        <li><i class="fas fa-check"></i> Business Analysis</li>
+        <li><i class="fas fa-check"></i> Logistics Management</li>
+        <li><i class="fas fa-check"></i> Administrative Work</li>
+      </ul>
+    </article>
+      <article class="service-card">
+        <i class="fas fa-tools service-icon"></i>
+        <h3>Auto Repair & Workshop Management</h3>
       <p>Experience in auto repair and workshop management, including diagnostics, repairs, customer handling, and project coordination.</p>
-    </div>
-
+      <ul class="service-features">
+        <li><i class="fas fa-check"></i> Vehicle Diagnostics</li>
+        <li><i class="fas fa-check"></i> Repair Services</li>
+        <li><i class="fas fa-check"></i> Customer Relations</li>
+      </ul>
+    </article>
   </div>
 </section>
 
-<section class="contact-section" id="contact">
+<section class="contact-section contact" id="contact" aria-label="Contact Section">
+  <span class="contact-subtitle">Get In Touch</span>
   <h2>Contact Me</h2>
-
-  <div class="contact-cards">
-
-    <div class="contact-card">
-      <div class="contact-icon">
-        <i class="fa-brands fa-whatsapp"></i>
+  <p class="contact-description">Have a project in mind or want to collaborate? Let's talk!</p>
+  <div class="contact-container">
+    <aside class="contact-info">
+      <article class="contact-card">
+        <div class="contact-icon-wrapper">
+          <i class="fa-brands fa-whatsapp contact-icon"></i>
+        </div>
+        <h3>WhatsApp</h3>
+        <p>Let's chat directly</p>
+        <a href="https://wa.me/212632604957" class="contact-btn" target="_blank">
+          <i class="fa-brands fa-whatsapp"></i> Message Me
+        </a>
+      </article>
+      <article class="contact-card">
+        <div class="contact-icon-wrapper">
+          <i class="fas fa-envelope contact-icon"></i>
+        </div>
+        <h3>Email</h3>
+        <p>bouskouryounes@gmail.com</p>
+        <a href="mailto:bouskouryounes@gmail.com" class="contact-btn" target="_blank">
+          <i class="fas fa-envelope"></i> Send Email
+        </a>
+      </article>
+      <article class="contact-card">
+        <div class="contact-icon-wrapper">
+          <i class="fas fa-map-marker-alt contact-icon"></i>
+        </div>
+        <h3>Location</h3>
+        <p>Casablanca, Morocco</p>
+        <span class="contact-btn disabled">
+          <i class="fas fa-map-marker-alt"></i> Available
+        </span>
+      </article>
+    </aside>
+    <form class="contact-form" action="mailto:bouskouryounes@gmail.com" method="get" enctype="text/plain">
+      <div class="form-group">
+        <label><i class="fas fa-user"></i> Your Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
       </div>
-      <h3>WhatsApp</h3>
-      <a href="https://wa.me/212632604957" class="contact-btn">Message Me</a>
-    </div>
-
-    <div class="contact-card">
-      <div class="contact-icon">
-        <i class="fas fa-envelope"></i>
+      <div class="form-group">
+        <label><i class="fas fa-envelope"></i> Your Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
       </div>
-      <h3>Email</h3>
-      <a href="mailto:bouskouryounes@gmail.com" class="contact-btn">Send Email</a>
-    </div>
-
+      <div class="form-group">
+        <label><i class="fas fa-tag"></i> Subject</label>
+        <input type="text" name="subject" placeholder="What's this about?" required>
+      </div>
+      <div class="form-group">
+        <label><i class="fas fa-comment"></i> Your Message</label>
+        <textarea name="body" rows="5" placeholder="Tell me about your project..." required></textarea>
+      </div>
+        <button type="submit" class="submit-btn">
+        Send Message
+        <i class="fas fa-paper-plane"></i>
+      </button>
+    </form>
   </div>
 </section>
-
+</main>
 </body>
 </html>

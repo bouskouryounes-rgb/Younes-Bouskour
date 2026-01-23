@@ -221,64 +221,82 @@
   </div>
 </section>
 
-<section class="contact-section contact" id="contact" aria-label="Contact Section">
-  <span class="contact-subtitle">Get In Touch</span>
-  <h2>Contact Me</h2>
-  <p class="contact-description">Have a project in mind or want to collaborate? Let's talk!</p>
-  <div class="contact-container">
-    <aside class="contact-info">
-      <article class="contact-card">
-        <div class="contact-icon-wrapper">
-          <i class="fa-brands fa-whatsapp contact-icon"></i>
+<section class="contact-section" id="contact">
+  <header>
+    <span class="contact-subtitle">Get In Touch</span>
+    <h2>Contact Me</h2>
+    <p>Have a project in mind or want to collaborate? Let's talk!</p>
+  </header>
+  <div class="contact-wrapper">
+    <aside class="contact-channels">
+      <article class="channel-item channel-whatsapp">
+        <div class="channel-icon">
+          <i class="fa-brands fa-whatsapp"></i>
         </div>
-        <h3>WhatsApp</h3>
-        <p>Let's chat directly</p>
-        <a href="https://wa.me/212632604957" class="contact-btn" target="_blank">
-          <i class="fa-brands fa-whatsapp"></i> Message Me
-        </a>
+        <div class="channel-content">
+          <h3>WhatsApp</h3>
+          <p>Quick chat available</p>
+          <a href="https://wa.me/212632604957" class="channel-link" target="_blank" rel="noopener noreferrer" aria-label="Contact via WhatsApp">
+            <span>Start Conversation</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
       </article>
-      <article class="contact-card">
-        <div class="contact-icon-wrapper">
-          <i class="fas fa-envelope contact-icon"></i>
+      <article class="channel-item channel-email">
+        <div class="channel-icon">
+          <i class="fas fa-envelope"></i>
         </div>
-        <h3>Email</h3>
-        <p>bouskouryounes@gmail.com</p>
-        <a href="mailto:bouskouryounes@gmail.com" class="contact-btn" target="_blank">
-          <i class="fas fa-envelope"></i> Send Email
-        </a>
+        <div class="channel-content">
+          <h3>Email</h3>
+          <p>bouskouryounes@gmail.com</p>
+          <a href="mailto:bouskouryounes@gmail.com" class="channel-link" target="_blank" rel="noopener noreferrer" aria-label="Send email">
+            <span>Send Email</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
       </article>
-      <article class="contact-card">
-        <div class="contact-icon-wrapper">
-          <i class="fas fa-map-marker-alt contact-icon"></i>
+      <article class="channel-item channel-location">
+        <div class="channel-icon">
+          <i class="fas fa-map-marker-alt"></i>
         </div>
-        <h3>Location</h3>
-        <p>Casablanca, Morocco</p>
-        <span class="contact-btn disabled">
-          <i class="fas fa-map-marker-alt"></i> Available
-        </span>
+        <div class="channel-content">
+          <h3>Location</h3>
+          <p>Casablanca, Morocco</p>
+          <span class="channel-status" aria-label="Available for work">
+            <i class="fas fa-check-circle"></i> Available
+          </span>
+        </div>
       </article>
     </aside>
-    <form class="contact-form" action="mailto:bouskouryounes@gmail.com" method="get" enctype="text/plain">
-      <div class="form-group">
-        <label><i class="fas fa-user"></i> Your Name</label>
-        <input type="text" name="name" placeholder="Enter your name" required>
+    <form class="contact-form" action="mailto:bouskouryounes@gmail.com" method="get" enctype="text/plain" aria-label="Contact form">
+      <div class="form-header">
+        <h3>Send a Message</h3>
+        <p>Fill out the form below and I'll get back to you</p>
       </div>
-      <div class="form-group">
-        <label><i class="fas fa-envelope"></i> Your Email</label>
-        <input type="email" name="email" placeholder="Enter your email" required>
+      <div class="form-body">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="contact-name">Your Name</label>
+            <input type="text" id="contact-name" name="name" placeholder="John Doe" required autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="contact-email">Your Email</label>
+            <input type="email" id="contact-email" name="email" placeholder="john@example.com" required autocomplete="email">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="contact-subject">Subject</label>
+          <input type="text" id="contact-subject" name="subject" placeholder="Project Inquiry" required>
+        </div>
+        <div class="form-group">
+          <label for="contact-message">Your Message</label>
+          <textarea id="contact-message" name="body" rows="6" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="submit-btn" aria-label="Submit contact form">
+          <span>Send Message</span>
+          <i class="fas fa-paper-plane"></i>
+        </button>
       </div>
-      <div class="form-group">
-        <label><i class="fas fa-tag"></i> Subject</label>
-        <input type="text" name="subject" placeholder="What's this about?" required>
-      </div>
-      <div class="form-group">
-        <label><i class="fas fa-comment"></i> Your Message</label>
-        <textarea name="body" rows="5" placeholder="Tell me about your project..." required></textarea>
-      </div>
-        <button type="submit" class="submit-btn">
-        Send Message
-        <i class="fas fa-paper-plane"></i>
-      </button>
     </form>
   </div>
 </section>

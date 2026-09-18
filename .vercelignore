@@ -1,0 +1,5 @@
+# Source and tooling files that should not be published
+_old
+tools
+cv/source
+README.md

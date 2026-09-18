@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://younes-bouskour.vercel.app/sitemap.xml
